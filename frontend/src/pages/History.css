@@ -1,0 +1,162 @@
+/* Background */
+.history-container {
+    min-height: 100vh;
+    background: #f4f7fc;
+    padding: 40px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Welcome Heading */
+.history-container h1 {
+    text-align: center;
+    font-size: 42px;
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.history-subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Card */
+.history-card {
+    width: 85%;
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border-left: 8px solid #2563eb;
+}
+
+.history-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(37,99,235,0.2);
+}
+
+/* Interview Title */
+.history-card h2 {
+    color: #2563eb;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Details */
+.history-card p {
+    font-size: 18px;
+    margin: 12px 0;
+    color: #374151;
+}
+
+.history-card strong {
+    color: #111827;
+}
+
+/* Divider */
+.history-card hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Section Titles */
+.history-card h3 {
+    color: #1e40af;
+    margin: 20px 0;
+    font-size: 24px;
+}
+
+/* Summary */
+.summary-box {
+    background: #eef4ff;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    margin-bottom: 20px;
+}
+
+/* Lists */
+.history-card ul {
+    padding-left: 25px;
+}
+
+.history-card li {
+    margin: 10px 0;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Loading */
+.history-container h2 {
+    text-align: center;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.history-card{
+    width:95%;
+    padding:20px;
+}
+
+.history-container h1{
+    font-size:32px;
+}
+
+}
+.welcome-title{
+    text-align:center;
+    font-size:48px;
+    font-weight:700;
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.welcome-title span{
+    color:#2563eb;
+}
+
+.history-subtitle{
+    text-align:center;
+    font-size:18px;
+    color:#6b7280;
+    margin-bottom:45px;
+    letter-spacing:0.5px;
+}
+.welcome-title span{
+    color:#2563eb;
+    font-weight:800;
+}
+.back-btn,
+.home-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.back-btn:hover {
+    background: #1d4ed8;
+}
+
+.home-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.home-btn:hover {
+    background: #15803d;
+}
